@@ -1,0 +1,13 @@
+# Vivado / Xilinx junk files
+*.jou
+*.log
+*.str
+.Xil/
+xsim.dir/
+xvlog.pb
+xelab.pb
+
+# ModelSim / Questa junk
+vsim.wlf
+work/
+transcript
